@@ -21,7 +21,7 @@ Java · Spring · TypeScript · Angular · Oracle · PostgreSQL · Docker Compos
 운영 중인 서비스라 코드는 비공개입니다. 기술 결정과 문제 해결 과정은 링크에 정리했습니다.
 
 **개인 프로젝트** · AI(Claude)와 함께 기획부터 배포까지 혼자 만든 것들
-- [gajing](https://github.com/GMLRJS/gajing) · 가징: 맛집 릴스를 인스타 DM으로 보내면 지도에 꽂아 주고 친구 지도와 합쳐 주는 서비스 (Node.js, SQLite, Claude API, 카카오맵)
+- [gajing](https://github.com/GMLRJS/gajing) · 가징: 맛집 릴스를 인스타 DM으로 보내면 지도에 꽂아 주고 친구 지도와 합쳐 주는 서비스 (Node.js, SQLite, Claude API, 네이버·카카오 지도) · [기술 정리](https://indigo-comte-2bb.notion.site/42c8b946e398817d933dcfc3c4f8ce3a)
 - [geugeo-mango](https://github.com/GMLRJS/geugeo-mango) · 그거망고: 그 시절 폰 색감 카메라. 실제 사진 수백 장을 분석해 만든 필터 (Swift, Core Image, Python)
 - [gaemijip-app](https://github.com/GMLRJS/gaemijip-app) · 개미집: 주식 손익을 치킨·국밥으로 바꿔 보여 주는 개미 커뮤니티 (Capacitor, 공공데이터 시세 API, GitHub Actions)
 - [nuneul-gamja](https://github.com/GMLRJS/nuneul-gamja) · 눈을감자: 공중화장실 변기 안쪽을 미리 가려 주는 앱 (Swift, Core ML)
