@@ -24,7 +24,7 @@ Java · Spring · TypeScript · Angular · Oracle · PostgreSQL · Docker Compos
 - [gajing](https://github.com/GMLRJS/gajing) · 가징: 맛집 릴스를 인스타 DM으로 보내면 지도에 꽂아 주고 친구 지도와 합쳐 주는 서비스 (Node.js, SQLite, Claude API, 네이버·카카오 지도) · [기술 정리](https://indigo-comte-2bb.notion.site/42c8b946e398817d933dcfc3c4f8ce3a)
 - [geugeo-mango](https://github.com/GMLRJS/geugeo-mango) · 그거망고: 그 시절 폰 색감 카메라. 실제 사진 수백 장을 분석해 만든 필터 (Swift, Core Image, Python) · [기술 정리](https://indigo-comte-2bb.notion.site/42c8b946e3988172b462cd1b5a71c98c)
 - [gaemijip-app](https://github.com/GMLRJS/gaemijip-app) · 개미집: 주식 손익을 치킨·국밥으로 바꿔 보여 주는 개미 커뮤니티 (Capacitor, 공공데이터 시세 API, GitHub Actions)
-- [nuneul-gamja](https://github.com/GMLRJS/nuneul-gamja) · 눈을감자: 공중화장실 변기 안쪽을 미리 가려 주는 앱 (Swift, Core ML)
+- [nuneul-gamja](https://github.com/GMLRJS/nuneul-gamja) · 눈을감자: 공중화장실 변기 안쪽을 미리 가려 주는 앱 (Swift, Core ML) · [기술 정리](https://indigo-comte-2bb.notion.site/42c8b946e39881afb6e2fd02745bf9b6)
 - [kyeojamaja-todo](https://github.com/GMLRJS/kyeojamaja-todo) · 켜자마자: 앱을 켜는 순간 할 일을 알려 주는 투두 (Swift, App Intents)
 
 각 저장소 README에 만들면서 겪은 문제와 해결 과정을 적어 두었습니다.
