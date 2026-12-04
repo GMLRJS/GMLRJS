@@ -9,7 +9,7 @@ Java·Spring 백엔드와 Angular 화면, 데이터 설계부터 서버 배포�
 Java · Spring · TypeScript · Angular · Oracle · PostgreSQL · Docker Compose · Linux
 
 **대표 개인 프로젝트 · [뚝딱로그](https://indigo-comte-2bb.notion.site/42c8b946e3988180b452fe44a054f683)**
-사진과 짧은 메모를 카톡으로 보내면 네이버 블로그 원고를 써서 임시저장까지 해 주는 서비스. 개인 도구로 시작해 실제 고객에게 판매·운영 중
+사진과 짧은 메모를 카톡으로 보내면 네이버 블로그 원고를 써서 임시저장까지 해 주는 서비스. 개인 도구에서 시작해 유료 고객 대상으로 운영해 본 경험
 (Python · Playwright · Claude API · Cloudflare Workers · Ubuntu)
 
 - **부하 테스트로 찾은 병목**: 20명 동시 요청에서 189건 중 111건 연결 끊김 → 접속 대기 줄·동시 작업 수·파일 잠금 조정 후 300건 오류 0
@@ -22,8 +22,8 @@ Java · Spring · TypeScript · Angular · Oracle · PostgreSQL · Docker Compos
 
 **개인 프로젝트** · AI(Claude)와 함께 기획부터 배포까지 혼자 만든 것들
 - [gajing](https://github.com/GMLRJS/gajing) · 가징: 맛집 릴스를 인스타 DM으로 보내면 지도에 꽂아 주고 친구 지도와 합쳐 주는 서비스 (Node.js, SQLite, Claude API, 네이버·카카오 지도) · [기술 정리](https://indigo-comte-2bb.notion.site/42c8b946e398817d933dcfc3c4f8ce3a)
+- [gaemijip-app](https://github.com/GMLRJS/gaemijip-app) · 개미집: 주식 손익을 치킨·국밥으로 바꿔 보여 주는 개미 커뮤니티 (Capacitor, 공공데이터 시세 API, GitHub Actions) · [기술 정리](https://indigo-comte-2bb.notion.site/42c8b946e39881c69232ea895d258eb8)
 - [geugeo-mango](https://github.com/GMLRJS/geugeo-mango) · 그거망고: 그 시절 폰 색감 카메라. 실제 사진 수백 장을 분석해 만든 필터 (Swift, Core Image, Python) · [기술 정리](https://indigo-comte-2bb.notion.site/42c8b946e3988172b462cd1b5a71c98c)
-- [gaemijip-app](https://github.com/GMLRJS/gaemijip-app) · 개미집: 주식 손익을 치킨·국밥으로 바꿔 보여 주는 개미 커뮤니티 (Capacitor, 공공데이터 시세 API, GitHub Actions)
 - [nuneul-gamja](https://github.com/GMLRJS/nuneul-gamja) · 눈을감자: 공중화장실 변기 안쪽을 미리 가려 주는 앱 (Swift, Core ML) · [기술 정리](https://indigo-comte-2bb.notion.site/42c8b946e39881afb6e2fd02745bf9b6)
 - [kyeojamaja-todo](https://github.com/GMLRJS/kyeojamaja-todo) · 켜자마자: 앱을 켜는 순간 할 일을 알려 주는 투두 (Swift, App Intents)
 
