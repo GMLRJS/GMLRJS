@@ -9,7 +9,7 @@ Java·Spring 백엔드와 Angular 화면, 데이터 설계부터 서버 배포�
 Java · Spring · TypeScript · Angular · Oracle · PostgreSQL · Docker Compose · Linux
 
 **대표 개인 프로젝트 · [뚝딱로그](https://indigo-comte-2bb.notion.site/42c8b946e3988180b452fe44a054f683)**
-사진과 짧은 메모를 카톡으로 보내면 네이버 블로그 원고를 써서 임시저장까지 해 주는 서비스. 개인 도구로 시작해 일주일 만에 사업자 등록 후 실제 고객에게 판매·운영 중
+사진과 짧은 메모를 카톡으로 보내면 네이버 블로그 원고를 써서 임시저장까지 해 주는 서비스. 개인 도구로 시작해 실제 고객에게 판매·운영 중
 (Python · Playwright · Claude API · Cloudflare Workers · Ubuntu)
 
 - **부하 테스트로 찾은 병목**: 20명 동시 요청에서 189건 중 111건 연결 끊김 → 접속 대기 줄·동시 작업 수·파일 잠금 조정 후 300건 오류 0
