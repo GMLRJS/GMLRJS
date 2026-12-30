@@ -18,7 +18,7 @@ Java · Spring · TypeScript · Angular · Oracle · PostgreSQL · Docker Compos
 - **원가 61% 절감**: 모델 4가지 조합을 실측 비교해 편당 약 1,300원 → 330~680원
 - **조용한 실패 없애기**: 첫 사용자 장애에서 PC 프로그램이 말없이 꺼지는 문제를 발견, 상태 표시와 자동 재개로 해결
 
-운영 중인 서비스라 코드는 비공개입니다. 기술 결정과 문제 해결 과정은 링크에 정리했습니다.
+운영했던 서비스라 코드는 비공개입니다. 기술 결정과 문제 해결 과정은 링크에 정리했습니다.
 
 **개인 프로젝트** · AI(Claude)와 함께 기획부터 배포까지 혼자 만든 것들
 - [gajing](https://github.com/GMLRJS/gajing) · 가징: 맛집 릴스를 인스타 DM으로 보내면 지도에 꽂아 주고 친구 지도와 합쳐 주는 서비스 (Node.js, SQLite, Claude API, 네이버·카카오 지도) · [기술 정리](https://indigo-comte-2bb.notion.site/42c8b946e398817d933dcfc3c4f8ce3a)
@@ -27,10 +27,5 @@ Java · Spring · TypeScript · Angular · Oracle · PostgreSQL · Docker Compos
 - [nuneul-gamja](https://github.com/GMLRJS/nuneul-gamja) · 눈을감자: 공중화장실 변기 안쪽을 미리 가려 주는 앱 (Swift, Core ML) · [기술 정리](https://indigo-comte-2bb.notion.site/42c8b946e39881afb6e2fd02745bf9b6)
 
 각 저장소 README에 만들면서 겪은 문제와 해결 과정을 적어 두었습니다.
-
-**공개 저장소**
-- [finalProj](https://github.com/GMLRJS/finalProj) · 그룹웨어와 AI를 결합한 공동주택 통합관리 시스템 (교육 과정 최종 프로젝트, 팀장·DB 설계)
-- [golf](https://github.com/GMLRJS/golf) · MediaPipe로 골프 스윙 자세를 분석하는 Flask 서버
-- [face_ai](https://github.com/GMLRJS/face_ai) · MediaPipe 얼굴 랜드마크 기반 얼굴인식 모듈
 
 회사 프로젝트 코드는 공개하지 않습니다.
